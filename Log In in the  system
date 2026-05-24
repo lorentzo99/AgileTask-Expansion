@@ -1,0 +1,14 @@
+# Simulated Database
+USERS = {"alice@uni.edu": "pass123", "bob@uni.edu": "pass456"}
+
+def login(email, password):
+    if USERS.get(email.lower()) == password:
+        return "Login Successful"
+    return "Invalid Credentials"
+
+# Tests
+print(login("alice@uni.edu", "pass123"))  # Successful
+print(login("alice@uni.edu", "wrong"))    # Failed
+
+
+
